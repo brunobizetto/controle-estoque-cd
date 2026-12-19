@@ -80,13 +80,15 @@
 - **Arrastar que levanta:** só volta se o painel montável de widgets entrar.
 - Aguardando o Bruno escolher a lista final na prévia.
 
-### Ajustes finos compatíveis (aguardando o Bruno aprovar)
+### Ajustes finos aprovados (19/12/2026), com prévia na mesma página
 - Altura dinâmica: abrir e fechar linhas expansíveis (`.m-det`) com `grid-template-rows: 0fr → 1fr`, não com `display:none`.
 - Paletas e degradês em OKLCH: gerar as variantes do tema claro e os degradês (medalhas, login) com `oklch()` / `in oklch`.
 - Troca com desfoque: ao trocar peças/posições/ciclo, o valor sai e entra com um blur leve.
 - Borda com transparência: contorno `rgba` de 1px em fotos de perfil e imagens, para não "vazar" no fundo.
 - Raio concêntrico: raio interno = raio externo − espaçamento, quando o espaço entre eles for pequeno (≤ 8px), como no segmentado e na pílula.
 - Ícone no peso do texto: espessura do traço do `icm` proporcional ao tamanho (hoje é 2.2 fixo).
+- Já existem no app: profundidade no escuro (o card é mais claro que o fundo) e pontas com máscara (`mask-image`).
+- Descartado: mistura multiply, porque o app é escuro por padrão e o multiply só funciona em fundo claro.
 
 ### LGPD e ranking (rascunhos na prévia, para validar com o jurídico)
 - Aviso no primeiro acesso ("Li e entendi"), tela "Seus dados" no Meu perfil e regras de uso.
@@ -95,5 +97,3 @@
   - prazo dos acessos (sugestão: 12 meses);
   - prazo das folgas (sugestão: 5 anos).
 - Ranking: recomendação **"Só pódio"** para os colegas. Cada um vê a própria posição e o gestor vê tudo.
-- Já existem no app: profundidade no escuro (o card é mais claro que o fundo) e pontas com máscara (`mask-image`).
-- Descartado: mistura multiply, porque o app é escuro por padrão e o multiply só funciona em fundo claro.
