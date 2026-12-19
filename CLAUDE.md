@@ -59,26 +59,22 @@
 - Toda animação respeita `prefers-reduced-motion` (`reduzMov()` / `efxReduz()`).
 - Alvos de toque com 44px ou mais.
 
-### Animações (prévia: https://claude.ai/artifact/2L4fUQ43UmqFdXxpWx9WpY)
-- **Recomendadas:**
-  - número que gira (KPIs);
-  - tema que espalha em círculo (View Transitions);
-  - certinho que se desenha (reaproveitar o do Treino 5S);
-  - botão vira progresso ("Entrar", "Gerar PPTX");
-  - segurar pra confirmar (ações destrutivas);
-  - aba deslizante;
-  - apagar que fecha.
-- **Talvez:**
-  - texto que decifra;
-  - carregar e revelar (skeleton);
-  - menu que nasce do botão;
-  - arrastar pro lado (aprovar ou recusar folga);
-  - carrossel com profundidade (medalhas);
-  - busca que abre.
-- **Descartadas:** botão ímã, coração líquido, fotos em leque, pilha de notificação, balão com peso.
-- **Botão elástico:** o efeito de apertar já existe.
+### Animações: todas aprovadas em 19/12/2026 (prévia: https://claude.ai/artifact/2L4fUQ43UmqFdXxpWx9WpY)
+- Número que gira (KPIs).
+- **Tema que espalha como tinta derramada:** View Transitions com `clip-path: polygon` de borda irregular e escorridos, a partir do botão.
+- Certinho que se desenha (reaproveitar o do Treino 5S).
+- Botão vira progresso ("Entrar", "Gerar PPTX").
+- Segurar pra confirmar (ações destrutivas).
+- **Aba deslizante elástica:** a seleção encolhe, estica até o alvo e volta a crescer ao chegar. Vale no segmentado e na barra de abas.
+- Apagar que fecha.
+- Texto que decifra (abertura do app).
+- Carregar e revelar (skeleton nas áreas do banco).
+- Menu que nasce do botão ☰.
+- Arrastar pro lado (aprovar ou recusar folga).
+- Carrossel com profundidade (medalhas).
+- Busca que abre (equipe no Admin).
+- **Descartadas:** botão ímã, coração líquido, fotos em leque, pilha de notificação, balão com peso. O botão elástico já existe.
 - **Arrastar que levanta:** só volta se o painel montável de widgets entrar.
-- Aguardando o Bruno escolher a lista final na prévia.
 
 ### Ajustes finos aprovados (19/12/2026), com prévia na mesma página
 - Altura dinâmica: abrir e fechar linhas expansíveis (`.m-det`) com `grid-template-rows: 0fr → 1fr`, não com `display:none`.
@@ -96,4 +92,4 @@
   - encarregado de dados e contato;
   - prazo dos acessos (sugestão: 12 meses);
   - prazo das folgas (sugestão: 5 anos).
-- Ranking: recomendação **"Só pódio"** para os colegas. Cada um vê a própria posição e o gestor vê tudo.
+- **Ranking (decidido):** cada colaborador pode ocultar o próprio perfil no Meu perfil. Os colegas veem "Colega oculto" no lugar e o gestor vê todos.
