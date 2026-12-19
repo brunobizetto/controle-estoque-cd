@@ -61,7 +61,10 @@
 
 ### Animações: todas aprovadas em 19/12/2026 (prévia: https://claude.ai/artifact/2L4fUQ43UmqFdXxpWx9WpY)
 - Número que gira (KPIs).
-- **Tema que espalha como tinta derramada:** View Transitions com `clip-path: polygon` de borda irregular e escorridos, a partir do botão.
+- **Troca de tema, duas opções na prévia (Bruno escolhe):**
+  - tinta derramada: View Transitions com `clip-path: polygon` de borda irregular e escorridos, a partir do botão;
+  - onda estilo app Claude: frente ondulada e desfocada (máscara SVG) que desce pela tela; o tema novo surge esmaecendo e o antigo some esmaecendo.
+- **Interruptores liga/desliga iguais em todo o app:** a bolinha encolhe, estica até o outro lado e volta a crescer, como a aba deslizante.
 - Certinho que se desenha (reaproveitar o do Treino 5S).
 - Botão vira progresso ("Entrar", "Gerar PPTX").
 - Segurar pra confirmar (ações destrutivas).
