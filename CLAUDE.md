@@ -61,7 +61,8 @@
 
 ### Animações: todas aprovadas em 19/12/2026 (prévia: https://claude.ai/artifact/2L4fUQ43UmqFdXxpWx9WpY)
 - Número que gira (KPIs).
-- **Troca de tema, duas opções na prévia (Bruno escolhe):**
+- **Troca de tema, três opções na prévia (Bruno escolhe):**
+  - gota d'água (pedida como igual ao app Claude): círculo sai do centro do botão e cobre a tela; junto, anéis de ondulação distorcem a tela como água (filtro SVG `feDisplacementMap`). O navegador não aplica esse filtro nas camadas do View Transitions, então a técnica é copiar a página numa camada por cima já no tema novo, abrir a cópia em círculo e distorcer as duas;
   - tinta derramada: View Transitions com `clip-path: polygon` de borda irregular e escorridos, a partir do botão;
   - onda estilo app Claude: frente ondulada e desfocada (máscara SVG) que desce pela tela; o tema novo surge esmaecendo e o antigo some esmaecendo.
 - **Interruptores liga/desliga iguais em todo o app:** a bolinha encolhe, estica até o outro lado e volta a crescer, como a aba deslizante.
