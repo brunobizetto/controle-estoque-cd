@@ -62,7 +62,7 @@
 ### Animações: todas aprovadas em 19/12/2026 (prévia: https://claude.ai/artifact/2L4fUQ43UmqFdXxpWx9WpY)
 - Número que gira (KPIs).
 - **Troca de tema, três opções na prévia (Bruno escolhe):**
-  - gota d'água (pedida como igual ao app Claude): círculo sai do centro do botão e cobre a tela; junto, dois anéis de "água" (`backdrop-filter` blur + brilho, recortados em anel por `mask`) passam por cima. Técnica: copiar a página uma vez numa camada já no tema novo e animar só `clip-path`, `transform` e `opacity` com WAAPI. **Não usar** filtro SVG `feDisplacementMap` quadro a quadro: travou no celular (testado em 19/12/2026);
+  - gota d'água estilo liquid glass (pedida como igual ao app Claude): círculo sai do centro do botão e cobre a tela; junto, dois anéis de vidro passam por cima. Cada anel tem refração (`backdrop-filter: url(#vidro)` com `feDisplacementMap` em `primitiveUnits="objectBoundingBox"`, mapa calculado uma vez e que cresce junto com o anel), brilho na borda de dentro, sombra na de fora e luz em diagonal. No Safari/iPhone, que não aceita `url()` no `backdrop-filter`, ficam brilho, sombra e desfoque. Técnica: copiar a página uma vez numa camada já no tema novo e animar só `clip-path`, `transform` e `opacity` com WAAPI. **Não usar** filtro SVG recalculado quadro a quadro na página: travou no celular (19/12/2026);
   - tinta derramada: View Transitions com `clip-path: polygon` de borda irregular e escorridos, a partir do botão;
   - onda estilo app Claude: frente ondulada e desfocada (máscara SVG) que desce pela tela; o tema novo surge esmaecendo e o antigo some esmaecendo.
 - **Interruptores liga/desliga iguais em todo o app:** a bolinha encolhe, estica até o outro lado e volta a crescer, como a aba deslizante.
