@@ -80,6 +80,14 @@
 - **Descartadas:** botão ímã, coração líquido, fotos em leque, pilha de notificação, balão com peso. O botão elástico já existe.
 - **Arrastar que levanta:** só volta se o painel montável de widgets entrar.
 
+### Senha com porcas, na tela de login (em prévia desde 20/12/2026; código de referência em `previa/animacoes.html`, cartão "Senha com porcas")
+- Só no login (Entrar), não em criar/trocar senha.
+- Cada caractere vira uma **porca sextavada** (SVG com furo, `fill-rule: evenodd`), no lugar da bolinha.
+- **Peso:** as porcas caem dentro da caixa da senha e o **fundo da própria caixa enverga** com elas (curva `(1+cos(πs))/2`, que sai lisa dos cantos arredondados), com mola amortecida e um tranco a cada porca que chega. Ao apagar, a caixa sobe.
+- **Senha errada:** o fundo da caixa estica como estilingue e lança as porcas para fora, girando; depois "Senha incorreta. Tente de novo."
+- **Senha certa:** a caixa some; as porcas saltam girando até o desenho do ✓; são **parafusadas** uma a uma (giram, apertam e dão um tranco); ficam verdes e se fundem numa **linha sólida de certo**. Botão: "Entrando…" e depois "Bem-vindo".
+- Com `prefers-reduced-motion`, pula a animação.
+
 ### Ajustes finos aprovados (19/12/2026), com prévia na mesma página
 - Altura dinâmica: abrir e fechar linhas expansíveis (`.m-det`) com `grid-template-rows: 0fr → 1fr`, não com `display:none`.
 - Paletas e degradês em OKLCH: gerar as variantes do tema claro e os degradês (medalhas, login) com `oklch()` / `in oklch`.
